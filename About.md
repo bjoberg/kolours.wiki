@@ -1,4 +1,5 @@
 Kolours is a simple web app that updates the page background when the user inputs an RGB color code.
+
 A personal design project, my goal with Kolours was to create the simplest, most robust web application that I could. Kolours doesn't do much, but with this project I attempted to build my first piece of "real" software that is fully functional, visually appealing, tested, and documented.
 
 ## How to use
